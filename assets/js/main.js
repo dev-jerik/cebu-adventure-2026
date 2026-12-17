@@ -32,7 +32,7 @@
 
   let updatePending = false;
 
-  const updateActive = () => {
+  const updateActive = (useHash = false) => {
     const probe = window.scrollY + Math.min(260, window.innerHeight * 0.3);
     let current = sections[0];
 
@@ -41,7 +41,7 @@
       if (top <= probe) current = section;
     });
 
-    const fromHash = sectionForHash();
+    const fromHash = useHash ? sectionForHash() : null;
     setActive(fromHash || current.id);
   };
 
@@ -50,17 +50,17 @@
     updatePending = true;
     window.setTimeout(() => {
       updatePending = false;
-      updateActive();
+      updateActive(false);
     }, 80);
   };
 
   window.addEventListener("scroll", requestUpdate, { passive: true });
   window.addEventListener("resize", requestUpdate);
-  window.addEventListener("hashchange", () => window.setTimeout(updateActive, 0));
+  window.addEventListener("hashchange", () => window.setTimeout(() => updateActive(true), 0));
 
   if (document.readyState === "complete") {
-    updateActive();
+    updateActive(true);
   } else {
-    window.addEventListener("load", updateActive);
+    window.addEventListener("load", () => updateActive(true));
   }
 })();
