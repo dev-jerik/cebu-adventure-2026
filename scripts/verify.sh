@@ -92,7 +92,8 @@ for value in src_values:
     if value.startswith(("#", "http://", "https://", "mailto:", "tel:", "data:")):
         continue
     checks += 1
-    if not (root / value).exists():
+    local_path = value.split("?", 1)[0]
+    if not (root / local_path).exists():
         errors.append(f"local reference does not exist: {value}")
 
 # Internal anchors must have matching ids.
