@@ -3780,6 +3780,131 @@ p {
   }
 }
 
+@media screen {
+  @media (max-width: 640px) {
+    .slide--day-0 .slide-note {
+      display: none;
+    }
+
+    .slide--day-0 .day-groups {
+      margin-top: 0.3rem;
+    }
+
+    .slide--day-0 .day-group .slide-list {
+      gap: 0.1rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.7rem;
+      line-height: 1.2;
+    }
+
+    .brochure-cards--three {
+      gap: 0.4rem;
+      margin-top: 0.4rem;
+    }
+
+    .brochure-cards--three .brochure-card {
+      padding: 0.5rem 0.65rem;
+    }
+
+    .brochure-cards--three .brochure-card h3 {
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    .brochure-cards--three .brochure-card .slide-list {
+      gap: 0.1rem;
+    }
+
+    .brochure-cards--three .brochure-card .slide-list li {
+      font-size: 0.7rem;
+      line-height: 1.2;
+    }
+
+    .brochure-cards--three .slide-note {
+      margin-top: 0.25rem;
+      font-size: 0.6rem;
+    }
+  }
+}
+
+@media screen {
+  @media (max-height: 520px) {
+    .slide--day-0 .slide-title {
+      font-size: 1.05rem;
+    }
+
+    .slide--day-0 .day-callout {
+      margin-top: 0.15rem;
+      padding: 0.25rem 0.45rem;
+    }
+
+    .slide--day-0 .day-callout__time {
+      font-size: 0.8rem;
+    }
+
+    .slide--day-0 .day-callout__text {
+      font-size: 0.55rem;
+    }
+
+    .slide--day-0 .day-groups {
+      gap: 0.1rem;
+      margin-top: 0.25rem;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.1rem 0.3rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      margin-bottom: 0.1rem;
+      font-size: 0.65rem;
+    }
+
+    .slide--day-0 .day-group .slide-list {
+      gap: 0;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.45rem;
+      line-height: 1.05;
+    }
+
+    .slide--day-0 .slide-note {
+      display: none;
+    }
+
+    .brochure-cards--three {
+      gap: 0.3rem;
+      margin-top: 0.35rem;
+    }
+
+    .brochure-card {
+      padding: 0.4rem 0.5rem;
+    }
+
+    .brochure-card h3 {
+      margin-bottom: 0.2rem;
+      font-size: 0.9rem;
+    }
+
+    .brochure-card .slide-list {
+      gap: 0.05rem;
+    }
+
+    .brochure-card .slide-list li {
+      font-size: 0.58rem;
+      line-height: 1.1;
+    }
+
+    .brochure-card .slide-note {
+      margin-top: 0.2rem;
+      font-size: 0.55rem;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .brochure {
     scroll-behavior: auto;
