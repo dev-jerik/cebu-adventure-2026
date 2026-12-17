@@ -15,9 +15,9 @@ or task app. Preparation items are informational lists only.
   chronological timeline.
 - **Destinations** — Cebu Safari and Adventure Park, SM Seaside City Cebu /
   Fun Park, the Cebu ferry port, and the optional IT Park stop.
-- **Travel Essentials** — what to bring, booking and ticket preparations,
-  family responsibilities, meal arrangements, ferry/transport notes,
-  accommodation notes, and a clear "still to confirm" list.
+- **Before you go** — packing and preparation, booking and ticket
+  preparations, family responsibilities, meal arrangements, ferry/transport
+  notes, accommodation notes, and an open-details list.
 - **Print** — a print action and print stylesheet that keeps the schedules and
   preparation/travel notes while hiding navigation and decorative imagery.
 - **Responsive navigation** — horizontal navigation on desktop, a compact
