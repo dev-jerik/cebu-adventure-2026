@@ -9,7 +9,7 @@ or task app. Preparation items are informational lists only.
 
 ## What is included
 
-- **Home** — trip title, dates, a short introduction, and a three-day overview.
+- **Home** — trip title, dates, a short introduction, a five-photo hero slideshow with pause and slide controls, and a three-day overview.
 - **Itinerary** — Day 0 (preparation and the 9:00 PM Baybay Pier call time),
   Day 1 (Cebu Safari), and Day 2 (SM Seaside / Fun Park), each as a
   chronological timeline.

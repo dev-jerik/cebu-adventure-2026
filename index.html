@@ -8,6 +8,9 @@
   <meta name="theme-color" content="#174D3A">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <noscript>
+    <style>.hero-slider { display: none; }</style>
+  </noscript>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -52,6 +55,13 @@
       <circle cx="12" cy="12" r="9"/>
       <path d="M12 11v5M12 8h.01"/>
     </symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24">
+      <rect x="7" y="5" width="3.5" height="14" rx="1" fill="currentColor"/>
+      <rect x="13.5" y="5" width="3.5" height="14" rx="1" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <path d="M8 5l11 7-11 7z" fill="currentColor"/>
+    </symbol>
   </svg>
 
   <header class="site-header">
@@ -88,13 +98,30 @@
     </div>
 
     <section id="home" class="hero" aria-labelledby="hero-title">
-      <img class="hero-img" src="assets/img/hero.jpg" alt="Tropical island with a white sand beach and turquoise water" width="1800" height="1200" fetchpriority="high">
+      <div class="hero-slides" aria-label="Trip photo slideshow">
+        <img class="hero-img is-active" src="assets/img/hero.jpg" alt="Tropical island with a white sand beach and turquoise water" width="1800" height="1200" fetchpriority="high">
+        <img class="hero-img" src="assets/img/day-0-port.jpg" alt="A Cebu ferry port with boats and harbor" width="1600" height="1000" loading="eager">
+        <img class="hero-img" src="assets/img/day-1-safari.jpg" alt="Cebu Safari and Adventure Park with native wildlife" width="1800" height="900" loading="eager">
+        <img class="hero-img" src="assets/img/day-2-seaside.jpg" alt="SM Seaside City Cebu with a seaside promenade" width="1600" height="1000" loading="eager">
+        <img class="hero-img" src="assets/img/itpark.jpg" alt="The IT Park in Cebu with greenery and modern buildings" width="1200" height="800" loading="eager">
+      </div>
       <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-slider" role="group" aria-label="Slideshow controls">
+        <button class="hero-slider-dot" type="button" data-hero-slide="0" aria-label="Show photo 1" aria-current="true"></button>
+        <button class="hero-slider-dot" type="button" data-hero-slide="1" aria-label="Show photo 2"></button>
+        <button class="hero-slider-dot" type="button" data-hero-slide="2" aria-label="Show photo 3"></button>
+        <button class="hero-slider-dot" type="button" data-hero-slide="3" aria-label="Show photo 4"></button>
+        <button class="hero-slider-dot" type="button" data-hero-slide="4" aria-label="Show photo 5"></button>
+        <button class="hero-pause" type="button" data-hero-pause aria-label="Pause slideshow">
+          <svg class="icon hero-icon-pause" aria-hidden="true"><use href="#icon-pause"></use></svg>
+          <svg class="icon hero-icon-play" aria-hidden="true"><use href="#icon-play"></use></svg>
+        </button>
+      </div>
       <div class="hero-inner">
         <p class="eyebrow">A family adventure</p>
         <h1 id="hero-title">Cebu Adventure 2026</h1>
         <p class="hero-dates">December 18–20, 2026</p>
-        <p class="hero-text">Three days in Cebu: safari, seaside, and a slow ferry home — with the times, prep, and practical details in one place.</p>
+        <p class="hero-text">Three days in Cebu: safari, seaside, and a slow ferry home.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#itinerary">Explore the itinerary</a>
           <button class="button button-secondary" type="button" data-print>Print itinerary</button>
