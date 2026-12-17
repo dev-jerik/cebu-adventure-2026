@@ -10,7 +10,7 @@ or task app. Preparation items are informational lists only.
 ## What is included
 
 - **Brochure** — a 10-screen full-screen slideshow: welcome, overview, Day 0, Day 1, Day 2, pack & bookings, meals & stay, travel logistics, tickets & reminders, and closing. Navigate with swipe, Previous/Next, clickable dot indicators, or keyboard arrows; the counter and progress show the current slide. No vertical scrolling on supported desktop, mobile portrait, or mobile landscape viewports.
-- **Day content** — Day 0 groups preparation by Things to Bring / Jerik & Dhebie / Bantilan-Beltran Family; Day 1 and Day 2 use the supplied schedules with important/optional markers.
+- **Day content** — Day 0 is preparation and the night transfer (we're already in Baybay); Day 1 and Day 2 are the two adventure days, using the supplied schedules with important/optional markers.
 - **Travel information** — ferry, transport, accommodation, safari tickets, reminders, and open details, with missing items marked "not yet supplied" rather than invented.
 - **Details and print** — the full chronological itinerary remains in the details/print fallback; print keeps the schedules and notes while hiding the brochure chrome.
 - **Responsive behavior** — layouts adapt for desktop, tablet, mobile portrait, and mobile landscape; reduced-motion preferences disable smooth scrolling and decorative transitions.
