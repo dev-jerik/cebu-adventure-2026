@@ -94,10 +94,31 @@
         <p class="eyebrow">A family adventure</p>
         <h1 id="hero-title">Cebu Adventure 2026</h1>
         <p class="hero-dates">December 18–20, 2026</p>
-        <p class="hero-text">Three days of safari fun, seaside shopping, and a ferry home — with the preparation, times, and practical details in one place.</p>
+        <p class="hero-text">Three days in Cebu: safari, seaside, and a slow ferry home — with the times, prep, and practical details in one place.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#itinerary">Explore the itinerary</a>
           <button class="button button-secondary" type="button" data-print>Print itinerary</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trip-facts" aria-label="Trip facts at a glance">
+      <div class="section-inner trip-facts-inner">
+        <div class="trip-fact">
+          <span class="trip-fact-label">When</span>
+          <p>December 18–20, 2026</p>
+        </div>
+        <div class="trip-fact">
+          <span class="trip-fact-label">Route</span>
+          <p>Cebu → Cebu Safari → SM Seaside → Baybay</p>
+        </div>
+        <div class="trip-fact">
+          <span class="trip-fact-label">Key time</span>
+          <p>9:00 PM · Day 0 Baybay Pier call</p>
+        </div>
+        <div class="trip-fact">
+          <span class="trip-fact-label">Status</span>
+          <p>Details open; a few bookings to confirm</p>
         </div>
       </div>
     </section>
@@ -110,21 +131,33 @@
 
         <div class="day-cards">
           <a class="day-card" href="#day-0">
-            <span class="day-card-label">Day 0 · December 18</span>
+            <div class="day-card-top">
+              <span class="day-card-label">Day 0 · December 18</span>
+              <span class="day-card-focus">Prepare</span>
+            </div>
             <h3>The Adventure Begins!</h3>
-            <p>Preparation, packing lists, and the 9:00 PM Baybay Pier call time.</p>
+            <p>Pack, confirm the bookings, and be at Baybay Pier for the 9:00 PM call.</p>
+            <p class="day-card-key"><span>Key moment</span>9:00 PM · Baybay Pier call</p>
             <span class="day-card-link">Start with Day 0 <span aria-hidden="true">→</span></span>
           </a>
           <a class="day-card" href="#day-1">
-            <span class="day-card-label">Day 1 · December 19</span>
+            <div class="day-card-top">
+              <span class="day-card-label">Day 1 · December 19</span>
+              <span class="day-card-focus">Safari</span>
+            </div>
             <h3>Into the Wild!</h3>
-            <p>Cebu Safari, a group breakfast, lunch inside the park, and an optional IT Park evening.</p>
+            <p>An early start, Cebu Safari, lunch inside the park, and a relaxed evening — with an optional IT Park visit.</p>
+            <p class="day-card-key"><span>Key moment</span>10:00 AM · Safari tour starts</p>
             <span class="day-card-link">Start with Day 1 <span aria-hidden="true">→</span></span>
           </a>
           <a class="day-card" href="#day-2">
-            <span class="day-card-label">Day 2 · December 20</span>
+            <div class="day-card-top">
+              <span class="day-card-label">Day 2 · December 20</span>
+              <span class="day-card-focus">Seaside</span>
+            </div>
             <h3>Fun Before We Go!</h3>
-            <p>SM Seaside and the Fun Park, then the Cebu–Baybay ferry home.</p>
+            <p>SM Seaside and the Fun Park, then a late ferry home from Baybay.</p>
+            <p class="day-card-key"><span>Key moment</span>10:00 PM · Ferry departs</p>
             <span class="day-card-link">Start with Day 2 <span aria-hidden="true">→</span></span>
           </a>
         </div>
@@ -132,7 +165,12 @@
         <div class="overview-teaser">
           <div>
             <h3>Travel essentials</h3>
-            <p>What to bring, what is confirmed, and what is still to check before we go.</p>
+            <p>The practical side of the trip, and the few things we haven't nailed down yet.</p>
+            <ul class="teaser-list">
+              <li>Pack &amp; bookings</li>
+              <li>Meals &amp; transport</li>
+              <li>Sleep &amp; open details</li>
+            </ul>
           </div>
           <a class="button button-light" href="#essentials">Go to travel essentials</a>
         </div>
@@ -144,6 +182,12 @@
         <p class="section-kicker">The itinerary</p>
         <h2 id="itinerary-title">Follow the days</h2>
         <p class="section-lede">Each day is in chronological order. Times are local; optional items are clearly labelled.</p>
+
+        <div class="jump-days" aria-label="Jump to a day">
+          <a href="#day-0"><span>Day 0</span><small>Dec 18</small></a>
+          <a href="#day-1"><span>Day 1</span><small>Dec 19</small></a>
+          <a href="#day-2"><span>Day 2</span><small>Dec 20</small></a>
+        </div>
 
         <article class="day-block" id="day-0">
           <header class="day-header">
@@ -459,7 +503,7 @@
     <section id="destinations" class="section section-destinations" aria-labelledby="destinations-title">
       <div class="section-inner">
         <p class="section-kicker">Destinations</p>
-        <h2 id="destinations-title">A look at the places</h2>
+        <h2 id="destinations-title">Where the trip goes</h2>
         <p class="section-lede">The two main anchors of the trip, plus the ferry port and the optional IT Park stop.</p>
 
         <div class="dest-grid">
@@ -468,9 +512,13 @@
               <img src="assets/img/day-1-safari.jpg" alt="Wide view of Cebu Safari and Adventure Park among green hills and flower plots" width="1800" height="900" loading="lazy">
             </figure>
             <div class="dest-body">
-              <p class="dest-eyebrow">Day 1 · Main activity</p>
+              <div class="dest-topline">
+                <p class="dest-eyebrow">Day 1 · Main activity</p>
+                <span class="dest-status">Main plan</span>
+              </div>
               <h3>Cebu Safari and Adventure Park</h3>
               <p>A wildlife park and safari experience. Specific animal encounters, shows, rides, and inclusions are not confirmed.</p>
+              <p class="dest-plan"><span>Plan around</span>10:00 AM–4:00 PM</p>
               <span class="text-link">Day 1 schedule <span aria-hidden="true">→</span></span>
             </div>
           </a>
@@ -480,9 +528,13 @@
               <img src="assets/img/day-2-seaside.jpg" alt="SM City Seaside Cebu in Cebu City" width="1600" height="1000" loading="lazy">
             </figure>
             <div class="dest-body">
-              <p class="dest-eyebrow">Day 2 · Main activity</p>
+              <div class="dest-topline">
+                <p class="dest-eyebrow">Day 2 · Main activity</p>
+                <span class="dest-status">Main plan</span>
+              </div>
               <h3>SM Seaside City Cebu / Fun Park</h3>
               <p>The Day 2 base for shopping and the Fun Park. Specific attraction names, ticket inclusions, and operating hours are not confirmed.</p>
+              <p class="dest-plan"><span>Plan around</span>11:00 AM–6:00 PM</p>
               <span class="text-link">Day 2 schedule <span aria-hidden="true">→</span></span>
             </div>
           </a>
@@ -492,9 +544,13 @@
               <img src="assets/img/day-0-port.jpg" alt="Ferry terminal and boats at a Cebu port" width="1600" height="1000" loading="lazy">
             </figure>
             <div class="dest-body">
-              <p class="dest-eyebrow">Arrival &amp; return</p>
+              <div class="dest-topline">
+                <p class="dest-eyebrow">Arrival &amp; return</p>
+                <span class="dest-status">Logistics</span>
+              </div>
               <h3>Cebu Port / Ferry</h3>
               <p>The ferry journey includes the Baybay Pier call time and the Cebu–Baybay departure.</p>
+              <p class="dest-plan"><span>Plan around</span>9:00 PM call · 10:00 PM departure</p>
               <span class="text-link">Trip logistics <span aria-hidden="true">→</span></span>
             </div>
           </a>
@@ -504,9 +560,13 @@
               <img src="assets/img/itpark.jpg" alt="Cebu City skyline at sunset with buildings and trees" width="1200" height="800" loading="lazy">
             </figure>
             <div class="dest-body">
-              <p class="dest-eyebrow">Optional · Day 1 evening</p>
+              <div class="dest-topline">
+                <p class="dest-eyebrow">Optional · Day 1 evening</p>
+                <span class="dest-status">Optional</span>
+              </div>
               <h3>IT Park</h3>
               <p>An optional evening visit, or rest at the accommodation. The exact venue or reservation is not confirmed.</p>
+              <p class="dest-plan"><span>Plan around</span>9:00 PM</p>
               <span class="text-link">Day 1 evening <span aria-hidden="true">→</span></span>
             </div>
           </a>
@@ -519,12 +579,27 @@
     <section id="essentials" class="section section-essentials" aria-labelledby="essentials-title">
       <div class="section-inner">
         <p class="section-kicker">Travel essentials</p>
-        <h2 id="essentials-title">What to bring, what's confirmed, what's left</h2>
-        <p class="section-lede">The practical details we have today, plus what still needs to be confirmed. Nothing here is a booking reference or a guaranteed arrangement.</p>
+        <h2 id="essentials-title">Before you go</h2>
+        <p class="section-lede">The practical details we have, plus the few things still open. Nothing here is a booking reference or a guaranteed arrangement.</p>
+
+        <div class="status-band" aria-label="Trip status at a glance">
+          <div class="status-item">
+            <span class="status-label">Set</span>
+            <p><strong>9:00 PM</strong> · Day 0 Baybay Pier call</p>
+          </div>
+          <div class="status-item">
+            <span class="status-label">To confirm</span>
+            <p>Van, accommodation, ferry tickets, and safari tickets</p>
+          </div>
+          <div class="status-item">
+            <span class="status-label">Not shared yet</span>
+            <p>Ferry operator, van provider, and accommodation details</p>
+          </div>
+        </div>
 
         <div class="essentials-grid">
           <div class="essentials-group">
-            <h3>What to bring</h3>
+            <h3>Pack &amp; prep</h3>
             <ul class="info-list">
               <li>2 days' worth of clothes for activities.</li>
               <li>1 day's worth of homewear / sleepwear.</li>
@@ -535,35 +610,46 @@
           </div>
 
           <div class="essentials-group">
-            <h3>Booking &amp; ticket preparations</h3>
-            <ul class="info-list">
-              <li><strong>Jerik &amp; Dhebie:</strong> confirm van bookings, confirm the accommodation booking, prepare ferry tickets and IDs, and prepare Cebu Safari tickets.</li>
-            </ul>
+            <h3>Bookings &amp; tickets</h3>
+            <div class="owner-list">
+              <div class="owner-card">
+                <h4>Jerik &amp; Dhebie</h4>
+                <ul class="info-list">
+                  <li>Confirm van bookings.</li>
+                  <li>Confirm accommodation booking.</li>
+                  <li>Prepare ferry tickets and IDs.</li>
+                  <li>Prepare Cebu Safari tickets.</li>
+                </ul>
+              </div>
+              <div class="owner-card">
+                <h4>Bantilan-Beltran Family</h4>
+                <ul class="info-list">
+                  <li>Prepare Day 1 breakfast.</li>
+                </ul>
+              </div>
+            </div>
           </div>
 
           <div class="essentials-group">
-            <h3>Family responsibilities</h3>
-            <ul class="info-list">
-              <li><strong>Bantilan-Beltran Family:</strong> prepare Day 1 breakfast.</li>
-            </ul>
-          </div>
-
-          <div class="essentials-group">
-            <h3>Meal arrangements</h3>
-            <ul class="info-list">
-              <li><strong>Day 1:</strong> the group brings food for breakfast; lunch is purchased inside the safari; dinner is cooked at the accommodation.</li>
-              <li><strong>Day 2:</strong> breakfast is prepared at the accommodation; lunch is purchased at SM Seaside; dinner is purchased at the park if available.</li>
-            </ul>
-          </div>
-
-          <div class="essentials-group">
-            <h3>Ferry &amp; transportation</h3>
-            <ul class="info-list">
-              <li><strong>Day 1:</strong> 4:00–5:00 AM Cebu arrival; 6:00 AM van pickup to Cebu Safari; 8:00–9:00 AM safari arrival.</li>
-              <li><strong>Day 2:</strong> 8:00 PM travel to the pier; 10:00 PM Cebu–Baybay ferry departure.</li>
-              <li><strong>Ferry operator, vessel, booking reference, and exact terminal details:</strong> not yet supplied.</li>
-              <li><strong>Van provider, driver, contact number, and pickup location:</strong> not yet supplied.</li>
-            </ul>
+            <h3>Meals</h3>
+            <div class="meal-grid">
+              <div class="meal-card">
+                <h4>Day 1 · Safari day</h4>
+                <dl class="meal-list">
+                  <div><dt>Breakfast</dt><dd>Group brings food.</dd></div>
+                  <div><dt>Lunch</dt><dd>Purchased inside the safari.</dd></div>
+                  <div><dt>Dinner</dt><dd>Cooked at the accommodation.</dd></div>
+                </dl>
+              </div>
+              <div class="meal-card">
+                <h4>Day 2 · Seaside day</h4>
+                <dl class="meal-list">
+                  <div><dt>Breakfast</dt><dd>Prepared at the accommodation.</dd></div>
+                  <div><dt>Lunch</dt><dd>Purchased at SM Seaside.</dd></div>
+                  <div><dt>Dinner</dt><dd>Purchased at the park if available.</dd></div>
+                </dl>
+              </div>
+            </div>
           </div>
 
           <div class="essentials-group">
@@ -571,20 +657,43 @@
             <ul class="info-list">
               <li><strong>Day 1:</strong> 6:00 PM check-in.</li>
               <li><strong>Day 2:</strong> 10:00 AM check-out.</li>
-              <li><strong>Accommodation name, address, room details, and contact number:</strong> not yet supplied.</li>
             </ul>
+            <p class="missing-note">Accommodation name, address, room details, and contact number: not yet supplied.</p>
+          </div>
+
+          <div class="essentials-group">
+            <h3>Ferry &amp; transportation</h3>
+            <div class="transport-grid">
+              <div class="transport-card">
+                <h4>Day 1</h4>
+                <ul class="info-list">
+                  <li>4:00–5:00 AM — Cebu arrival</li>
+                  <li>6:00 AM — Van pickup to Cebu Safari</li>
+                  <li>8:00–9:00 AM — Safari arrival</li>
+                </ul>
+              </div>
+              <div class="transport-card">
+                <h4>Day 2</h4>
+                <ul class="info-list">
+                  <li>8:00 PM — Travel to the pier</li>
+                  <li>10:00 PM — Cebu–Baybay ferry departure</li>
+                </ul>
+              </div>
+            </div>
+            <p class="missing-note">Ferry operator, vessel, booking reference, and exact terminal details: not yet supplied.</p>
+            <p class="missing-note">Van provider, driver, contact number, and pickup location: not yet supplied.</p>
           </div>
         </div>
 
         <div class="pending-panel">
-          <h3>Still to confirm</h3>
+          <h3>Open details</h3>
           <ul class="pending-list">
             <li><strong>Cebu Safari:</strong> exact ticket inclusions or admission conditions.</li>
             <li><strong>SM Seaside Fun Park:</strong> exact attraction names, ticket inclusions, and operating hours.</li>
             <li><strong>Food:</strong> exact restaurant or food outlet names.</li>
             <li><strong>IT Park:</strong> exact venue or reservation.</li>
           </ul>
-          <p class="pending-note">If a detail is not listed here, it has not been supplied yet. We will update the page when it is confirmed.</p>
+          <p class="pending-note">Anything not listed here is still open. We'll update the page when it's confirmed.</p>
         </div>
       </div>
     </section>
