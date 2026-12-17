@@ -3905,6 +3905,105 @@ p {
   }
 }
 
+@media screen {
+  @media (max-height: 800px) and (min-width: 901px) {
+    .slide--day-0 .slide-note {
+      display: none;
+    }
+
+    .slide--day-0 .day-groups {
+      gap: 0.2rem;
+      margin-top: 0.4rem;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.45rem 0.6rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 0.95rem;
+    }
+
+    .slide--day-0 .day-group .slide-list {
+      gap: 0.1rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.72rem;
+      line-height: 1.2;
+    }
+
+    .slide--day-1 .schedule,
+    .slide--day-2 .schedule {
+      gap: 0.3rem;
+      margin-top: 0.8rem;
+    }
+
+    .slide--day-1 .schedule-item,
+    .slide--day-2 .schedule-item {
+      padding: 0.45rem 0.6rem;
+    }
+
+    .slide--day-1 .schedule-activity,
+    .slide--day-2 .schedule-activity {
+      font-size: 0.84rem;
+      line-height: 1.25;
+    }
+
+    .slide--day-1 .schedule-time,
+    .slide--day-2 .schedule-time {
+      font-size: 0.74rem;
+    }
+
+    .slide--day-2 .slide-body {
+      padding-top: 1.8rem;
+    }
+
+    .slide--day-2 .schedule {
+      margin-top: 0.7rem;
+    }
+
+    .slide--day-2 .schedule-item {
+      padding: 0.4rem 0.6rem;
+    }
+
+    .slide--day-2 .schedule-activity {
+      font-size: 0.82rem;
+    }
+
+    .slide--day-2 .schedule-time {
+      font-size: 0.72rem;
+    }
+
+    .brochure-cards--three {
+      margin-top: 0.4rem;
+    }
+
+    .brochure-card {
+      padding: 0.5rem 0.7rem;
+    }
+
+    .brochure-card h3 {
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    .brochure-card .slide-list {
+      gap: 0.1rem;
+    }
+
+    .brochure-card .slide-list li {
+      font-size: 0.7rem;
+      line-height: 1.15;
+    }
+
+    .brochure-card .slide-note {
+      margin-top: 0.25rem;
+      font-size: 0.6rem;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .brochure {
     scroll-behavior: auto;
