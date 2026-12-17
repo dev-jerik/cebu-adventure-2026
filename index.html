@@ -8,11 +8,8 @@
   <meta name="theme-color" content="#174D3A">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <noscript>
-    <style>.hero-slider { display: none; }</style>
-  </noscript>
 </head>
-<body id="top">
+<body id="top" class="brochure-page">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <svg class="svg-sprite" aria-hidden="true" focusable="false">
@@ -62,6 +59,12 @@
     <symbol id="icon-play" viewBox="0 0 24 24">
       <path d="M8 5l11 7-11 7z" fill="currentColor"/>
     </symbol>
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m14 6-6 6 6 6"/>
+    </symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m10 6 6 6-6 6"/>
+    </symbol>
   </svg>
 
   <header class="site-header">
@@ -97,26 +100,176 @@
       <p>December 18–20, 2026 · Itinerary and travel notes</p>
     </div>
 
-    <section id="home" class="hero" aria-labelledby="hero-title">
-      <div class="hero-slides" aria-label="Trip photo slideshow">
-        <img class="hero-img is-active" src="assets/img/hero.jpg" alt="Tropical island with a white sand beach and turquoise water" width="1800" height="1200" fetchpriority="high">
-        <img class="hero-img" src="assets/img/day-0-port.jpg" alt="A Cebu ferry port with boats and harbor" width="1600" height="1000" loading="eager">
-        <img class="hero-img" src="assets/img/day-1-safari.jpg" alt="Cebu Safari and Adventure Park with native wildlife" width="1800" height="900" loading="eager">
-        <img class="hero-img" src="assets/img/day-2-seaside.jpg" alt="SM Seaside City Cebu with a seaside promenade" width="1600" height="1000" loading="eager">
-        <img class="hero-img" src="assets/img/itpark.jpg" alt="The IT Park in Cebu with greenery and modern buildings" width="1200" height="800" loading="eager">
+    <section class="brochure" role="region" aria-label="Trip brochure" tabindex="0">
+      <div class="brochure-track">
+        <article class="slide slide--cover">
+          <img class="slide-bg" src="assets/img/hero.jpg" alt="Tropical island with a white sand beach and turquoise water" width="1800" height="1200" fetchpriority="high">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-inner slide-inner--bottom">
+            <p class="slide-kicker">A family adventure</p>
+            <h1 class="slide-title">Cebu Adventure 2026</h1>
+            <p class="slide-dates">December 18–20, 2026</p>
+            <p class="slide-text">Three days in Cebu: safari, seaside, and a slow ferry home.</p>
+            <p class="slide-hint">Swipe or use the arrows to explore <span aria-hidden="true">→</span></p>
+          </div>
+        </article>
+
+        <article class="slide slide--split">
+          <figure class="slide-media">
+            <img src="assets/img/day-0-port.jpg" alt="A Cebu ferry port with boats and harbor" width="1600" height="1000" loading="eager">
+          </figure>
+          <div class="slide-body">
+            <p class="slide-kicker">Day 0 · December 18</p>
+            <h2 class="slide-title">The night before</h2>
+            <p class="slide-lede">Prep + the 9:00 PM Baybay call.</p>
+            <ul class="slide-list">
+              <li>Pack and confirm the bookings.</li>
+              <li>Be at Baybay Pier for 9:00 PM.</li>
+              <li>Keep tickets and IDs ready.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="slide slide--split slide--media-right">
+          <figure class="slide-media">
+            <img src="assets/img/day-1-safari.jpg" alt="Cebu Safari and Adventure Park among green hills" width="1800" height="900" loading="eager">
+          </figure>
+          <div class="slide-body">
+            <p class="slide-kicker">Day 1 · December 19</p>
+            <h2 class="slide-title">Into the wild</h2>
+            <p class="slide-lede">4:00 AM arrival · 10:00 AM–4:00 PM Safari · 6:00 PM check-in.</p>
+            <ul class="slide-list">
+              <li>Early van pickup to Cebu Safari.</li>
+              <li>Safari tour with lunch inside the park.</li>
+              <li>Relax at the accommodation; optional IT Park.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="slide slide--split">
+          <figure class="slide-media">
+            <img src="assets/img/day-2-seaside.jpg" alt="SM City Seaside Cebu with a seaside promenade" width="1600" height="1000" loading="eager">
+          </figure>
+          <div class="slide-body">
+            <p class="slide-kicker">Day 2 · December 20</p>
+            <h2 class="slide-title">Fun before we go</h2>
+            <p class="slide-lede">10:00 AM check-out · 1:00–6:00 PM Fun Park · 10:00 PM ferry.</p>
+            <ul class="slide-list">
+              <li>Van to SM Seaside after check-out.</li>
+              <li>Fun Park and dinner at the park.</li>
+              <li>Late ferry home from Baybay.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="slide slide--flat">
+          <div class="slide-inner">
+            <p class="slide-kicker">Before you go</p>
+            <h2 class="slide-title">Pack &amp; bookings</h2>
+            <div class="brochure-cards">
+              <div class="brochure-card">
+                <h3>Pack &amp; prep</h3>
+                <ul class="slide-list">
+                  <li>2 days of activity clothes + 1 day of homewear.</li>
+                  <li>Jacket or wrap for the ferry.</li>
+                  <li>Cap, umbrella, or raincoat for the kids.</li>
+                  <li>Toiletries.</li>
+                </ul>
+              </div>
+              <div class="brochure-card">
+                <h3>Bookings &amp; tickets</h3>
+                <ul class="slide-list">
+                  <li>Confirm the van and accommodation.</li>
+                  <li>Prepare ferry tickets and IDs.</li>
+                  <li>Prepare Cebu Safari tickets.</li>
+                </ul>
+                <p class="slide-note">Jerik &amp; Dhebie · Bantilan-Beltran family</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide slide--flat">
+          <div class="slide-inner">
+            <p class="slide-kicker">Before you go</p>
+            <h2 class="slide-title">Meals &amp; stay</h2>
+            <div class="brochure-cards">
+              <div class="brochure-card">
+                <h3>Meals</h3>
+                <ul class="slide-list">
+                  <li><strong>Day 1:</strong> group breakfast, safari lunch, cooked dinner.</li>
+                  <li><strong>Day 2:</strong> cooked breakfast, SM Seaside lunch, park dinner if available.</li>
+                </ul>
+              </div>
+              <div class="brochure-card">
+                <h3>Stay</h3>
+                <ul class="slide-list">
+                  <li>Day 1 check-in at 6:00 PM.</li>
+                  <li>Day 2 check-out at 10:00 AM.</li>
+                </ul>
+                <p class="slide-note">Name, address, room details, and contact: not yet supplied.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide slide--flat slide--final">
+          <div class="slide-inner">
+            <p class="slide-kicker">Before you go</p>
+            <h2 class="slide-title">Ferry &amp; open details</h2>
+            <div class="brochure-cards">
+              <div class="brochure-card">
+                <h3>Ferry &amp; transport</h3>
+                <ul class="slide-list">
+                  <li>8:00 PM — travel to the pier.</li>
+                  <li>10:00 PM — Cebu–Baybay ferry departs.</li>
+                </ul>
+                <p class="slide-note">Operator, vessel, booking reference, terminal, van provider, and driver: not yet supplied.</p>
+              </div>
+              <div class="brochure-card">
+                <h3>Open details</h3>
+                <ul class="slide-list">
+                  <li>Cebu Safari ticket inclusions.</li>
+                  <li>SM Seaside Fun Park names and hours.</li>
+                  <li>Restaurant or food outlet names.</li>
+                  <li>IT Park venue or reservation.</li>
+                </ul>
+                <p class="slide-note">Anything not listed is still open. We'll update the page when it's confirmed.</p>
+              </div>
+            </div>
+            <div class="slide-end">
+              <p class="slide-thanks">See you in Cebu.</p>
+              <button class="button button-primary" type="button" data-brochure-start>Back to the start</button>
+            </div>
+            <details class="brochure-credits">
+              <summary>Photo credits</summary>
+              <p>Hero and IT Park images: Bernd Dittrich and Hitoshi Namura via Unsplash, under the Unsplash License. Cebu Safari, SM Seaside, and ferry port images: Wikimedia Commons contributors, under CC BY 4.0 or CC BY-SA 4.0. See <code>assets/img/CREDITS.md</code> for file pages and authors.</p>
+            </details>
+          </div>
+        </article>
       </div>
-      <div class="hero-overlay" aria-hidden="true"></div>
-      <div class="hero-slider" role="group" aria-label="Slideshow controls">
-        <button class="hero-slider-dot" type="button" data-hero-slide="0" aria-label="Show photo 1" aria-current="true"></button>
-        <button class="hero-slider-dot" type="button" data-hero-slide="1" aria-label="Show photo 2"></button>
-        <button class="hero-slider-dot" type="button" data-hero-slide="2" aria-label="Show photo 3"></button>
-        <button class="hero-slider-dot" type="button" data-hero-slide="3" aria-label="Show photo 4"></button>
-        <button class="hero-slider-dot" type="button" data-hero-slide="4" aria-label="Show photo 5"></button>
-        <button class="hero-pause" type="button" data-hero-pause aria-label="Pause slideshow">
-          <svg class="icon hero-icon-pause" aria-hidden="true"><use href="#icon-pause"></use></svg>
-          <svg class="icon hero-icon-play" aria-hidden="true"><use href="#icon-play"></use></svg>
+
+      <div class="brochure-progress" aria-hidden="true">
+        <span class="brochure-progress__bar" data-brochure-progress></span>
+      </div>
+
+      <div class="brochure-controls" role="group" aria-label="Brochure navigation">
+        <button class="brochure-arrow" type="button" data-brochure-prev aria-label="Previous slide">
+          <svg class="icon" aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+        </button>
+        <p class="brochure-counter" aria-live="polite">
+          <span data-brochure-counter>01</span> / <span data-brochure-total>07</span>
+        </p>
+        <button class="brochure-arrow" type="button" data-brochure-next aria-label="Next slide">
+          <svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
         </button>
       </div>
+    </section>
+
+    <div class="details">
+      <section id="home" class="hero" aria-labelledby="hero-title">
+      <img class="hero-img" src="assets/img/hero.jpg" alt="Tropical island with a white sand beach and turquoise water" width="1800" height="1200" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-inner">
         <p class="eyebrow">A family adventure</p>
         <h1 id="hero-title">Cebu Adventure 2026</h1>
@@ -724,6 +877,7 @@
         </div>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="site-footer">

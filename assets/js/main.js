@@ -66,87 +66,81 @@
 })();
 
 (() => {
-  const hero = document.querySelector(".hero");
-  if (!hero) return;
+  "use strict";
 
-  const slides = Array.from(hero.querySelectorAll(".hero-img"));
-  const dots = Array.from(hero.querySelectorAll("[data-hero-slide]"));
-  const pauseButton = hero.querySelector("[data-hero-pause]");
-  if (!slides.length || !dots.length || !pauseButton) return;
+  const brochure = document.querySelector(".brochure");
+  if (!brochure) return;
+
+  const track = brochure.querySelector(".brochure-track");
+  const slides = Array.from(brochure.querySelectorAll(".slide"));
+  const prev = brochure.querySelector("[data-brochure-prev]");
+  const next = brochure.querySelector("[data-brochure-next]");
+  const counter = brochure.querySelector("[data-brochure-counter]");
+  const total = brochure.querySelector("[data-brochure-total]");
+  const progress = brochure.querySelector("[data-brochure-progress]");
+  const start = brochure.querySelector("[data-brochure-start]");
+  if (!track || !slides.length || !prev || !next || !counter || !total || !progress) return;
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const totalCount = slides.length;
   let index = 0;
-  let timer = null;
-  let paused = reduceMotion.matches;
 
-  const showSlide = (nextIndex) => {
-    index = (nextIndex + slides.length) % slides.length;
-    slides.forEach((slide, slideIndex) => {
-      slide.classList.toggle("is-active", slideIndex === index);
-    });
-    dots.forEach((dot, dotIndex) => {
-      if (dotIndex === index) {
-        dot.setAttribute("aria-current", "true");
-      } else {
-        dot.removeAttribute("aria-current");
-      }
-    });
+  total.textContent = String(totalCount).padStart(2, "0");
+
+  const clampIndex = (value) => Math.max(0, Math.min(totalCount - 1, value));
+
+  const updateUI = (nextIndex) => {
+    index = clampIndex(nextIndex);
+    counter.textContent = String(index + 1).padStart(2, "0");
+    progress.style.width = `${totalCount === 1 ? 100 : (index / (totalCount - 1)) * 100}%`;
+    prev.disabled = index === 0;
+    next.disabled = index === totalCount - 1;
   };
 
-  const start = () => {
-    if (paused || reduceMotion.matches || timer) return;
-    timer = window.setInterval(() => showSlide(index + 1), 7000);
+  const goTo = (nextIndex, smooth = true) => {
+    const target = clampIndex(nextIndex);
+    const behavior = smooth && !reduceMotion.matches ? "smooth" : "auto";
+    brochure.scrollTo({ left: target * brochure.clientWidth, behavior });
+    updateUI(target);
   };
 
-  const stop = () => {
-    if (!timer) return;
-    window.clearInterval(timer);
-    timer = null;
+  const syncFromScroll = () => {
+    const width = brochure.clientWidth || 1;
+    const next = Math.round(brochure.scrollLeft / width);
+    if (next !== index) updateUI(next);
   };
 
-  const setPaused = (value) => {
-    paused = value;
-    pauseButton.classList.toggle("is-paused", paused);
-    pauseButton.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
-    if (paused) stop();
-    else start();
+  prev.addEventListener("click", () => goTo(index - 1));
+  next.addEventListener("click", () => goTo(index + 1));
+  if (start) start.addEventListener("click", () => goTo(0));
+
+  brochure.addEventListener("scroll", syncFromScroll, { passive: true });
+  brochure.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      goTo(index + 1);
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      goTo(index - 1);
+    } else if (event.key === "Home") {
+      event.preventDefault();
+      goTo(0, false);
+    } else if (event.key === "End") {
+      event.preventDefault();
+      goTo(totalCount - 1, false);
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    brochure.scrollTo({ left: index * brochure.clientWidth, behavior: "auto" });
+    syncFromScroll();
+  });
+
+  const reset = () => {
+    brochure.scrollLeft = 0;
+    updateUI(0);
   };
 
-  dots.forEach((dot, dotIndex) => {
-    dot.addEventListener("click", () => {
-      showSlide(dotIndex);
-      if (!paused) {
-        stop();
-        start();
-      }
-    });
-  });
-
-  pauseButton.addEventListener("click", () => setPaused(!paused));
-
-  hero.addEventListener("mouseenter", stop);
-  hero.addEventListener("mouseleave", () => {
-    if (!paused) start();
-  });
-  hero.addEventListener("focusin", stop);
-  hero.addEventListener("focusout", (event) => {
-    if (!hero.contains(event.relatedTarget) && !paused) start();
-  });
-
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stop();
-    else if (!paused) start();
-  });
-
-  reduceMotion.addEventListener("change", () => {
-    if (reduceMotion.matches) setPaused(true);
-    else if (!paused) start();
-  });
-
-  if (paused) {
-    pauseButton.classList.add("is-paused");
-    pauseButton.setAttribute("aria-label", "Play slideshow");
-  } else {
-    start();
-  }
+  requestAnimationFrame(reset);
+  window.setTimeout(reset, 100);
 })();
