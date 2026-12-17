@@ -2601,3 +2601,1192 @@ p {
     display: none;
   }
 }
+
+@media screen {
+  .slide-start {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+  }
+
+  .slide-start .slide-hint {
+    margin: 0;
+  }
+
+  .slide-inner--center,
+  .slide--overview .slide-inner {
+    justify-content: center;
+    min-height: 100%;
+  }
+
+  .slide--overview .slide-title {
+    color: var(--charcoal);
+  }
+
+  .slide--overview .slide-lede {
+    color: var(--muted);
+  }
+
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    width: 100%;
+    max-width: 1000px;
+    margin: 1.5rem auto 0;
+  }
+
+  .overview-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    padding: 1.25rem;
+    border: 1px solid rgba(23, 77, 58, 0.14);
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: var(--shadow);
+    color: var(--charcoal);
+    font: inherit;
+    cursor: pointer;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .overview-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(232, 119, 60, 0.6);
+    box-shadow: 0 14px 30px rgba(15, 56, 43, 0.12);
+  }
+
+  .overview-card:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+  }
+
+  .overview-card__index {
+    color: var(--orange-deep);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .overview-card h3 {
+    margin: 0.45rem 0 0.5rem;
+    color: var(--forest);
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    line-height: 1.1;
+  }
+
+  .overview-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+
+  .overview-card__meta {
+    margin-top: auto;
+    padding-top: 0.9rem;
+    color: var(--forest);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  .day-callout {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1rem 0 0;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid var(--orange);
+    border-radius: 0.75rem;
+    background: rgba(255, 255, 255, 0.82);
+  }
+
+  .day-callout__time {
+    color: var(--forest);
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .day-callout__text {
+    color: var(--charcoal);
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .day-groups {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 0.9rem;
+  }
+
+  .day-group {
+    padding: 0.8rem 0.9rem;
+    border: 1px solid rgba(23, 77, 58, 0.12);
+    border-radius: 0.9rem;
+    background: rgba(255, 255, 255, 0.72);
+  }
+
+  .day-group h3 {
+    margin: 0 0 0.4rem;
+    color: var(--forest);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    line-height: 1.2;
+  }
+
+  .day-group .slide-list {
+    gap: 0.3rem;
+  }
+
+  .day-group .slide-list li {
+    font-size: 0.88rem;
+    line-height: 1.35;
+  }
+
+  .schedule {
+    list-style: none;
+    margin: 1rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+
+  .schedule-item {
+    padding: 0.55rem 0.7rem;
+    border: 1px solid rgba(23, 77, 58, 0.12);
+    border-radius: 0.75rem;
+    background: rgba(255, 255, 255, 0.72);
+  }
+
+  .schedule-time {
+    display: block;
+    color: var(--forest);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+
+  .schedule-activity {
+    display: block;
+    margin-top: 0.15rem;
+    color: var(--charcoal);
+    font-size: 0.88rem;
+    line-height: 1.3;
+  }
+
+  .schedule-item--important {
+    border-color: rgba(23, 77, 58, 0.4);
+    background: #eaf1e9;
+  }
+
+  .schedule-item--optional {
+    border-style: dashed;
+    background: #fbf1df;
+  }
+
+  .badge {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.1rem 0.35rem;
+    border-radius: 999px;
+    background: var(--orange);
+    color: var(--white);
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    vertical-align: 0.1em;
+  }
+
+  .badge--optional {
+    background: #a86b1d;
+  }
+
+  .brochure-cards--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .brochure-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .brochure-card h3 .icon {
+    width: 1.1rem;
+    height: 1.1rem;
+    flex: 0 0 auto;
+  }
+
+  .brochure-dots {
+    position: fixed;
+    bottom: 5rem;
+    left: 50%;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    transform: translateX(-50%);
+  }
+
+  .brochure-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(23, 77, 58, 0.3);
+    cursor: pointer;
+    transition: background 0.18s ease, transform 0.18s ease;
+  }
+
+  .brochure-dot:hover {
+    background: var(--forest);
+  }
+
+  .brochure-dot[aria-current="true"] {
+    background: var(--orange);
+    transform: scale(1.25);
+  }
+
+  .brochure-dot:focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 3px;
+  }
+
+  .slide--closing .slide-overlay {
+    background: linear-gradient(
+      to top,
+      rgba(15, 56, 43, 0.97) 0%,
+      rgba(15, 56, 43, 0.6) 55%,
+      rgba(15, 56, 43, 0.35) 100%
+    );
+  }
+
+  .slide--closing .slide-title {
+    font-size: clamp(3rem, 8vw, 7rem);
+  }
+
+  .slide--closing .brochure-credits {
+    max-width: 60ch;
+  }
+
+  @media (max-width: 900px) {
+    .overview-grid {
+      grid-template-columns: 1fr;
+      max-width: 520px;
+    }
+
+    .overview-card {
+      padding: 1rem;
+    }
+
+    .brochure-cards--three {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .slide--day-0,
+    .slide--day-1,
+    .slide--day-2 {
+      grid-template-rows: minmax(220px, 34vh) 1fr;
+    }
+
+    .slide--day-0 .slide-media,
+    .slide--day-1 .slide-media,
+    .slide--day-2 .slide-media {
+      order: 1;
+      height: 100%;
+    }
+
+    .slide--day-0 .slide-body,
+    .slide--day-1 .slide-body,
+    .slide--day-2 .slide-body {
+      order: 2;
+      padding: 1rem 1rem 6rem;
+    }
+
+    .slide--day-0 .slide-title,
+    .slide--day-1 .slide-title,
+    .slide--day-2 .slide-title {
+      font-size: 2rem;
+    }
+
+    .slide--day-0 .slide-lede,
+    .slide--day-1 .slide-lede,
+    .slide--day-2 .slide-lede {
+      font-size: 0.9rem;
+    }
+
+    .slide--day-0 .day-callout {
+      margin-top: 0.6rem;
+      padding: 0.55rem 0.75rem;
+    }
+
+    .slide--day-0 .day-callout__time {
+      font-size: 1.25rem;
+    }
+
+    .slide--day-0 .day-callout__text {
+      font-size: 0.8rem;
+    }
+
+    .slide--day-0 .day-groups {
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.55rem 0.7rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 0.95rem;
+    }
+
+    .slide--day-0 .day-group .slide-list {
+      gap: 0.2rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.76rem;
+      line-height: 1.3;
+    }
+
+    .slide--day-0 .slide-note {
+      margin-top: 0.4rem;
+      font-size: 0.68rem;
+    }
+
+    .slide--day-1 .schedule,
+    .slide--day-2 .schedule {
+      gap: 0.3rem;
+      margin-top: 0.5rem;
+    }
+
+    .slide--day-1 .schedule-item,
+    .slide--day-2 .schedule-item {
+      padding: 0.4rem 0.5rem;
+    }
+
+    .slide--day-1 .schedule-time,
+    .slide--day-2 .schedule-time {
+      font-size: 0.65rem;
+    }
+
+    .slide--day-1 .schedule-activity,
+    .slide--day-2 .schedule-activity {
+      font-size: 0.74rem;
+      line-height: 1.25;
+    }
+
+    .slide--day-1 .badge,
+    .slide--day-2 .badge {
+      margin-left: 0.2rem;
+      font-size: 0.55rem;
+    }
+  }
+
+  @media (max-height: 520px) {
+    :root {
+      --header-h: 3.5rem;
+    }
+
+    .brochure-page .site-header,
+    .brochure-page .header-inner {
+      height: 3.5rem;
+    }
+
+    .brochure,
+    .brochure-progress {
+      top: 3.5rem;
+    }
+
+    .slide-inner {
+      padding: 1rem 1.25rem 4.5rem;
+    }
+
+    .slide-title {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .slide-text,
+    .slide-lede {
+      font-size: 0.9rem;
+    }
+
+    .slide-hint {
+      margin-top: 0.75rem;
+    }
+
+    .slide-start {
+      margin-top: 0.75rem;
+    }
+
+    .slide--split {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+    }
+
+    .slide--split .slide-media,
+    .slide--split .slide-body {
+      order: 0;
+    }
+
+    .slide--split .slide-media {
+      min-height: 100%;
+      height: auto;
+    }
+
+    .slide--split .slide-body {
+      padding: 1rem 1.25rem 4.5rem;
+      justify-content: center;
+    }
+
+    .slide--day-0,
+    .slide--day-1,
+    .slide--day-2 {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+    }
+
+    .overview-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .overview-card {
+      padding: 0.8rem;
+    }
+
+    .overview-card h3 {
+      font-size: 1.1rem;
+    }
+
+    .overview-card p {
+      font-size: 0.8rem;
+    }
+
+    .brochure-cards,
+    .brochure-cards--three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .brochure-card {
+      padding: 0.8rem 1rem;
+    }
+
+    .brochure-card h3 {
+      margin-bottom: 0.4rem;
+      font-size: 1.15rem;
+    }
+
+    .slide-list li {
+      font-size: 0.8rem;
+    }
+
+    .day-callout {
+      margin-top: 0.5rem;
+      padding: 0.5rem 0.75rem;
+    }
+
+    .day-callout__time {
+      font-size: 1.2rem;
+    }
+
+    .day-groups {
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .day-group {
+      padding: 0.55rem 0.7rem;
+    }
+
+    .day-group h3 {
+      font-size: 0.95rem;
+    }
+
+    .day-group .slide-list li {
+      font-size: 0.78rem;
+    }
+
+    .schedule {
+      gap: 0.3rem;
+      margin-top: 0.5rem;
+    }
+
+    .schedule-item {
+      padding: 0.4rem 0.55rem;
+    }
+
+    .schedule-time {
+      font-size: 0.7rem;
+    }
+
+    .schedule-activity {
+      font-size: 0.78rem;
+    }
+
+    .brochure-controls {
+      bottom: 0.5rem;
+    }
+
+    .brochure-dots {
+      bottom: 3.5rem;
+    }
+  }
+}
+
+@media screen {
+  @media (min-width: 901px) {
+    .slide--day-0 .slide-body {
+      padding: 2rem 2rem 5rem;
+    }
+
+    .slide--day-0 .slide-title {
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+    }
+
+    .slide--day-0 .slide-lede {
+      font-size: 0.95rem;
+    }
+
+    .slide--day-0 .day-callout {
+      margin-top: 0.6rem;
+      padding: 0.6rem 0.8rem;
+    }
+
+    .slide--day-0 .day-callout__time {
+      font-size: 1.3rem;
+    }
+
+    .slide--day-0 .day-callout__text {
+      font-size: 0.82rem;
+    }
+
+    .slide--day-0 .day-groups {
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.6rem 0.75rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 1rem;
+    }
+
+    .slide--day-0 .day-group .slide-list {
+      gap: 0.2rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.82rem;
+      line-height: 1.3;
+    }
+
+    .slide--day-0 .slide-note {
+      margin-top: 0.5rem;
+      font-size: 0.75rem;
+    }
+  }
+}
+
+@media screen {
+  @media (max-width: 640px) {
+    .slide--overview .slide-inner {
+      padding: 1rem 1rem 6rem;
+    }
+
+    .slide--overview .slide-title {
+      font-size: 2rem;
+    }
+
+    .slide--overview .slide-lede {
+      font-size: 0.9rem;
+    }
+
+    .overview-grid {
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .overview-card {
+      padding: 0.8rem 0.9rem;
+    }
+
+    .overview-card h3 {
+      margin: 0.3rem 0 0.35rem;
+      font-size: 1.2rem;
+    }
+
+    .overview-card p {
+      font-size: 0.82rem;
+      line-height: 1.35;
+    }
+
+    .overview-card__meta {
+      padding-top: 0.6rem;
+      font-size: 0.7rem;
+    }
+
+    .slide--day-0 {
+      grid-template-rows: minmax(200px, 30vh) minmax(0, 1fr);
+    }
+
+    .slide--day-0 .slide-body {
+      min-height: 0;
+      padding: 0.8rem 0.8rem 5.5rem;
+    }
+
+    .slide--day-0 .slide-title {
+      font-size: 1.75rem;
+    }
+
+    .slide--day-0 .slide-lede {
+      display: none;
+    }
+
+    .slide--day-0 .day-callout {
+      margin-top: 0.45rem;
+      padding: 0.45rem 0.65rem;
+    }
+
+    .slide--day-0 .day-callout__time {
+      font-size: 1.1rem;
+    }
+
+    .slide--day-0 .day-callout__text {
+      font-size: 0.74rem;
+    }
+
+    .slide--day-0 .day-groups {
+      gap: 0.3rem;
+      margin-top: 0.4rem;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.45rem 0.6rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 0.9rem;
+    }
+
+    .slide--day-0 .day-group .slide-list {
+      gap: 0.15rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.72rem;
+      line-height: 1.25;
+    }
+
+    .slide--day-0 .slide-note {
+      margin-top: 0.15rem;
+      font-size: 0.62rem;
+    }
+
+    .brochure-cards--three {
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+    }
+
+    .brochure-cards--three > .brochure-card:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .brochure-cards--three .brochure-card {
+      padding: 0.7rem 0.8rem;
+    }
+
+    .brochure-cards--three .brochure-card h3 {
+      margin-bottom: 0.35rem;
+      font-size: 1.05rem;
+    }
+
+    .brochure-cards--three .slide-list {
+      gap: 0.2rem;
+    }
+
+    .brochure-cards--three .slide-list li {
+      font-size: 0.76rem;
+      line-height: 1.3;
+    }
+
+    .brochure-cards--three .slide-note {
+      margin-top: 0.4rem;
+      font-size: 0.68rem;
+    }
+
+    .slide-inner {
+      padding: 1rem 1rem 6rem;
+    }
+  }
+}
+
+@media screen {
+  @media (max-height: 520px) {
+    .slide--day-0 .slide-lede,
+    .slide--day-1 .slide-lede,
+    .slide--day-2 .slide-lede {
+      display: none;
+    }
+
+    .slide--day-0 .slide-title,
+    .slide--day-1 .slide-title,
+    .slide--day-2 .slide-title {
+      font-size: 1.6rem;
+    }
+
+    .slide--day-0 .day-groups {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .slide--day-0 .day-group:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.45rem 0.6rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 0.9rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.72rem;
+    }
+
+    .slide--day-0 .slide-note {
+      font-size: 0.65rem;
+    }
+
+    .slide--day-1 .schedule-item,
+    .slide--day-2 .schedule-item {
+      padding: 0.35rem 0.5rem;
+    }
+
+    .slide--day-1 .schedule-activity,
+    .slide--day-2 .schedule-activity {
+      font-size: 0.72rem;
+      line-height: 1.2;
+    }
+
+    .slide--day-1 .schedule-time,
+    .slide--day-2 .schedule-time {
+      font-size: 0.65rem;
+    }
+
+    .slide--closing .slide-title {
+      font-size: 2.6rem;
+    }
+
+    .slide--closing .slide-text {
+      font-size: 0.9rem;
+    }
+  }
+}
+
+@media screen {
+  @media (max-height: 520px) {
+    .slide-inner,
+    .slide--split .slide-body {
+      padding: 0.6rem 0.8rem 2.5rem;
+    }
+
+    .slide-title {
+      font-size: 1.8rem;
+    }
+
+    .slide-lede {
+      display: none;
+    }
+
+    .slide--day-0 .slide-title,
+    .slide--day-1 .slide-title,
+    .slide--day-2 .slide-title {
+      font-size: 1.6rem;
+    }
+
+    .slide--day-0 .day-callout {
+      margin-top: 0.4rem;
+      padding: 0.4rem 0.6rem;
+    }
+
+    .slide--day-0 .day-callout__time {
+      font-size: 1.1rem;
+    }
+
+    .slide--day-0 .day-callout__text {
+      font-size: 0.72rem;
+    }
+
+    .slide--day-0 .day-groups {
+      grid-template-columns: 1fr 1fr;
+      gap: 0.3rem;
+      margin-top: 0.4rem;
+    }
+
+    .slide--day-0 .day-group:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.4rem 0.55rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 0.85rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.7rem;
+      line-height: 1.2;
+    }
+
+    .slide--day-0 .slide-note {
+      margin-top: 0.25rem;
+      font-size: 0.6rem;
+    }
+
+    .slide--day-1 .schedule,
+    .slide--day-2 .schedule {
+      gap: 0.25rem;
+      margin-top: 0.4rem;
+    }
+
+    .slide--day-1 .schedule-item,
+    .slide--day-2 .schedule-item {
+      padding: 0.3rem 0.45rem;
+    }
+
+    .slide--day-1 .schedule-time,
+    .slide--day-2 .schedule-time {
+      font-size: 0.6rem;
+    }
+
+    .slide--day-1 .schedule-activity,
+    .slide--day-2 .schedule-activity {
+      font-size: 0.7rem;
+      line-height: 1.15;
+    }
+
+    .slide--day-1 .badge,
+    .slide--day-2 .badge {
+      margin-left: 0.15rem;
+      font-size: 0.5rem;
+    }
+
+    .brochure-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .brochure-cards--three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .brochure-card {
+      padding: 0.55rem 0.65rem;
+    }
+
+    .brochure-card h3 {
+      margin-bottom: 0.3rem;
+      font-size: 1rem;
+    }
+
+    .brochure-card .slide-list {
+      gap: 0.15rem;
+    }
+
+    .brochure-card .slide-list li {
+      font-size: 0.7rem;
+      line-height: 1.25;
+    }
+
+    .brochure-card .slide-note {
+      margin-top: 0.3rem;
+      font-size: 0.62rem;
+    }
+
+    .overview-grid {
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .overview-card {
+      padding: 0.55rem 0.65rem;
+    }
+
+    .overview-card h3 {
+      margin: 0.2rem 0 0.3rem;
+      font-size: 1rem;
+    }
+
+    .overview-card p {
+      font-size: 0.72rem;
+      line-height: 1.3;
+    }
+
+    .overview-card__meta {
+      padding-top: 0.4rem;
+      font-size: 0.65rem;
+    }
+
+    .slide--closing .slide-title {
+      font-size: 2.2rem;
+    }
+
+    .slide--closing .slide-text {
+      font-size: 0.85rem;
+    }
+
+    .slide--closing .brochure-credits {
+      font-size: 0.65rem;
+    }
+  }
+}
+
+@media screen {
+  @media (max-height: 520px) {
+    .slide--cover .slide-hint,
+    .slide--closing .brochure-credits {
+      display: none;
+    }
+
+    .slide--closing .slide-title {
+      font-size: 1.9rem;
+    }
+
+    .slide--closing .slide-text {
+      font-size: 0.8rem;
+    }
+
+    .slide--closing .slide-start {
+      margin-top: 0.5rem;
+    }
+
+    .slide--day-0 .slide-title,
+    .slide--day-1 .slide-title,
+    .slide--day-2 .slide-title {
+      font-size: 1.4rem;
+    }
+
+    .slide--day-0 .day-callout {
+      padding: 0.3rem 0.5rem;
+    }
+
+    .slide--day-0 .day-callout__time {
+      font-size: 1rem;
+    }
+
+    .slide--day-0 .day-callout__text {
+      font-size: 0.68rem;
+    }
+
+    .slide--day-0 .day-groups {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .slide--day-0 .day-group:last-child {
+      grid-column: auto;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.3rem 0.5rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 0.8rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.65rem;
+      line-height: 1.15;
+    }
+
+    .slide--day-0 .slide-note {
+      display: none;
+    }
+
+    .slide--day-1 .schedule-item,
+    .slide--day-2 .schedule-item {
+      padding: 0.25rem 0.4rem;
+    }
+
+    .slide--day-1 .schedule-activity,
+    .slide--day-2 .schedule-activity {
+      font-size: 0.68rem;
+      line-height: 1.1;
+    }
+
+    .slide--day-1 .schedule-time,
+    .slide--day-2 .schedule-time {
+      font-size: 0.58rem;
+    }
+
+    .slide--day-1 .badge,
+    .slide--day-2 .badge {
+      display: none;
+    }
+  }
+}
+
+@media screen {
+  @media (max-height: 520px) {
+    .slide--cover .slide-dates,
+    .slide--cover .slide-text,
+    .slide--cover .slide-start {
+      margin-top: 0.5rem;
+    }
+
+    .slide--day-1 .schedule,
+    .slide--day-2 .schedule {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}
+
+@media screen {
+  @media (max-height: 520px) {
+    .slide--cover .slide-inner--bottom,
+    .slide--closing .slide-inner--bottom {
+      padding-bottom: 5rem;
+    }
+
+    .slide--cover .slide-title,
+    .slide--closing .slide-title {
+      font-size: 1.4rem;
+    }
+
+    .slide--cover .slide-text,
+    .slide--closing .slide-text {
+      font-size: 0.8rem;
+    }
+
+    .slide--cover .slide-start,
+    .slide--closing .slide-start {
+      margin-top: 0.25rem;
+    }
+
+    .slide--day-0 .slide-title {
+      font-size: 1.2rem;
+    }
+
+    .slide--day-0 .day-callout {
+      margin-top: 0.2rem;
+    }
+
+    .slide--day-0 .day-callout__time {
+      font-size: 0.9rem;
+    }
+
+    .slide--day-0 .day-callout__text {
+      font-size: 0.62rem;
+    }
+
+    .slide--day-0 .day-groups {
+      gap: 0.2rem;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.25rem 0.45rem;
+    }
+
+    .slide--day-0 .day-group h3 {
+      font-size: 0.75rem;
+    }
+
+    .slide--day-0 .day-group .slide-list li {
+      font-size: 0.6rem;
+      line-height: 1.1;
+    }
+
+    .slide--day-1 .slide-body,
+    .slide--day-2 .slide-body {
+      padding-top: 0.4rem;
+    }
+
+    .slide--day-1 .slide-title,
+    .slide--day-2 .slide-title {
+      font-size: 1.2rem;
+    }
+
+    .slide--day-1 .schedule,
+    .slide--day-2 .schedule {
+      margin-top: 0.25rem;
+    }
+
+    .slide--day-1 .schedule-item,
+    .slide--day-2 .schedule-item {
+      padding: 0.2rem 0.35rem;
+    }
+
+    .slide--day-1 .schedule-activity,
+    .slide--day-2 .schedule-activity {
+      font-size: 0.65rem;
+      line-height: 1.05;
+    }
+
+    .slide--day-1 .schedule-time,
+    .slide--day-2 .schedule-time {
+      font-size: 0.55rem;
+    }
+  }
+}
+
+@media screen {
+  @media (max-height: 520px) {
+    .slide--day-0 .day-groups {
+      gap: 0.1rem;
+    }
+
+    .slide--day-0 .day-group {
+      padding: 0.15rem 0.4rem;
+    }
+
+    .slide--day-1 .schedule-item,
+    .slide--day-2 .schedule-item {
+      padding: 0.1rem 0.3rem;
+    }
+
+    .slide--day-0 .day-group .slide-list {
+      gap: 0.1rem;
+    }
+
+    .slide--day-0 .slide-body {
+      padding-top: 0.3rem;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brochure {
+    scroll-behavior: auto;
+  }
+
+  .overview-card,
+  .brochure-dot {
+    transition: none;
+  }
+}

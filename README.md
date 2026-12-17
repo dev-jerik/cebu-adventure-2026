@@ -9,19 +9,11 @@ or task app. Preparation items are informational lists only.
 
 ## What is included
 
-- **Home** — trip title, dates, a short introduction, a five-photo hero slideshow with pause and slide controls, and a three-day overview.
-- **Itinerary** — Day 0 (preparation and the 9:00 PM Baybay Pier call time),
-  Day 1 (Cebu Safari), and Day 2 (SM Seaside / Fun Park), each as a
-  chronological timeline.
-- **Destinations** — Cebu Safari and Adventure Park, SM Seaside City Cebu /
-  Fun Park, the Cebu ferry port, and the optional IT Park stop.
-- **Before you go** — packing and preparation, booking and ticket
-  preparations, family responsibilities, meal arrangements, ferry/transport
-  notes, accommodation notes, and an open-details list.
-- **Print** — a print action and print stylesheet that keeps the schedules and
-  preparation/travel notes while hiding navigation and decorative imagery.
-- **Responsive navigation** — horizontal navigation on desktop, a compact
-  bottom navigation on mobile, with an active-section indication.
+- **Brochure** — a 10-screen full-screen slideshow: welcome, overview, Day 0, Day 1, Day 2, pack & bookings, meals & stay, travel logistics, tickets & reminders, and closing. Navigate with swipe, Previous/Next, clickable dot indicators, or keyboard arrows; the counter and progress show the current slide. No vertical scrolling on supported desktop, mobile portrait, or mobile landscape viewports.
+- **Day content** — Day 0 groups preparation by Things to Bring / Jerik & Dhebie / Bantilan-Beltran Family; Day 1 and Day 2 use the supplied schedules with important/optional markers.
+- **Travel information** — ferry, transport, accommodation, safari tickets, reminders, and open details, with missing items marked "not yet supplied" rather than invented.
+- **Details and print** — the full chronological itinerary remains in the details/print fallback; print keeps the schedules and notes while hiding the brochure chrome.
+- **Responsive behavior** — layouts adapt for desktop, tablet, mobile portrait, and mobile landscape; reduced-motion preferences disable smooth scrolling and decorative transitions.
 
 All times and arrangements come from `docs/handoff/05_CONTENT_AND_ASSET_GUIDE.md`.
 Missing details are marked **not yet supplied**; the site does not invent
@@ -35,7 +27,7 @@ names.
 ├── index.html                 # the complete single-page site
 ├── assets/
 │   ├── css/styles.css         # visual design, responsive rules, print styles
-│   ├── js/main.js             # print action and active-section navigation
+│   ├── js/main.js             # print action, active-section navigation, and brochure slide/dot navigation
 │   └── img/                   # local, optimized images + CREDITS.md + favicon
 ├── docs/handoff/              # the supplied specification package
 ├── scripts/verify.sh          # lightweight content and reference checks
@@ -64,16 +56,13 @@ plans must not change.
 
 To add a day or destination:
 
-1. Add a new `<article class="day-block">` with a stable `id` (for example
-   `id="day-3"`), or a new card in `.dest-grid`.
-2. Add the matching anchor link in the overview day cards and/or navigation if
-   the section should be a primary destination.
-3. Keep the chronological `<ol class="timeline">` structure. Use
-   `timeline-item--featured` for main activities and
-   `timeline-item--important` for key departure/check-in events.
-4. Use `tag--optional` for optional items. Always include the word "Optional"
-   so the label is not conveyed by color alone.
-5. For missing information, use "not yet supplied" rather than a placeholder
+1. Add a new `<article class="slide">` to `.brochure-track` and a matching
+   dot, overview card, or button for direct navigation.
+2. Add a matching section in `.details` if it should appear in print.
+3. Keep the schedule as a list or grid. Use `schedule-item--important` or
+   `schedule-item--optional` for emphasis, and include the word "Important" or
+   "Optional" so the label is not conveyed by color alone.
+4. For missing information, use "not yet supplied" rather than a placeholder
    value that looks real.
 
 Preparation lists remain informational `<ul>` lists. Do not add checkboxes,

@@ -73,6 +73,7 @@
 
   const track = brochure.querySelector(".brochure-track");
   const slides = Array.from(brochure.querySelectorAll(".slide"));
+  const dots = Array.from(brochure.querySelectorAll(".brochure-dot"));
   const prev = brochure.querySelector("[data-brochure-prev]");
   const next = brochure.querySelector("[data-brochure-next]");
   const counter = brochure.querySelector("[data-brochure-counter]");
@@ -84,6 +85,8 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const totalCount = slides.length;
   let index = 0;
+  let programmaticTarget = null;
+  let programmaticTimer = null;
 
   total.textContent = String(totalCount).padStart(2, "0");
 
@@ -95,16 +98,29 @@
     progress.style.width = `${totalCount === 1 ? 100 : (index / (totalCount - 1)) * 100}%`;
     prev.disabled = index === 0;
     next.disabled = index === totalCount - 1;
+    dots.forEach((dot, dotIndex) => {
+      if (dotIndex === index) {
+        dot.setAttribute("aria-current", "true");
+      } else {
+        dot.removeAttribute("aria-current");
+      }
+    });
   };
 
   const goTo = (nextIndex, smooth = true) => {
     const target = clampIndex(nextIndex);
     const behavior = smooth && !reduceMotion.matches ? "smooth" : "auto";
+    programmaticTarget = target;
+    window.clearTimeout(programmaticTimer);
+    programmaticTimer = window.setTimeout(() => {
+      programmaticTarget = null;
+    }, 1200);
     brochure.scrollTo({ left: target * brochure.clientWidth, behavior });
     updateUI(target);
   };
 
   const syncFromScroll = () => {
+    if (programmaticTarget !== null) return;
     const width = brochure.clientWidth || 1;
     const next = Math.round(brochure.scrollLeft / width);
     if (next !== index) updateUI(next);
@@ -113,6 +129,15 @@
   prev.addEventListener("click", () => goTo(index - 1));
   next.addEventListener("click", () => goTo(index + 1));
   if (start) start.addEventListener("click", () => goTo(0));
+  const clearProgrammatic = () => {
+    programmaticTarget = null;
+    window.clearTimeout(programmaticTimer);
+  };
+  brochure.addEventListener("touchstart", clearProgrammatic, { passive: true });
+  brochure.addEventListener("wheel", clearProgrammatic, { passive: true });
+  brochure.querySelectorAll("[data-brochure-goto]").forEach((button) => {
+    button.addEventListener("click", () => goTo(Number(button.dataset.brochureGoto)));
+  });
 
   brochure.addEventListener("scroll", syncFromScroll, { passive: true });
   brochure.addEventListener("keydown", (event) => {

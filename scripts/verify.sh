@@ -15,11 +15,22 @@ errors = []
 checks = 0
 
 required = [
+    "Our Cebu Adventure",
     "Cebu Adventure 2026",
     "December 18–20, 2026",
+    "The trip at a glance",
+    "Three days, one family",
     "The Adventure Begins!",
     "Into the Wild!",
     "Fun Before We Go!",
+    "Let's Make Memories!",
+    "Travel logistics",
+    "Tickets &amp; reminders",
+    "Things to Bring",
+    "Jerik &amp; Dhebie",
+    "Bantilan-Beltran Family",
+    "Main attraction",
+    "Optional",
     "9:00 PM",
     "Baybay Pier Call Time",
     "2 days' worth of clothes for activities.",
